@@ -17,6 +17,7 @@
     <!-- FIXED: Upgraded compiler from 1.8 to 11 to satisfy Selenium 4.45.0 demands -->
     <maven.compiler.source>11</maven.compiler.source>
     <maven.compiler.target>11</maven.compiler.target>
+    <allure.version>2.35.3</allure.version>
   </properties>
 
   <dependencies>
@@ -55,8 +56,30 @@
       <artifactId>junit-jupiter-engine</artifactId>
       <version>5.10.2</version>
     </dependency>
+     <dependency>
+        <groupId>io.qameta.allure</groupId>
+        <artifactId>allure-cucumber7-jvm</artifactId>
+        <scope>test</scope>
+    </dependency>
+    <dependency>
+        <groupId>io.qameta.allure</groupId>
+        <artifactId>allure-testng</artifactId>
+        <scope>test</scope>
+    </dependency>
   </dependencies>
 
+<!-- Add allure-bom to dependency management to ensure correct versions of all the dependencies are used -->
+<dependencyManagement>
+    <dependencies>
+        <dependency>
+            <groupId>io.qameta.allure</groupId>
+            <artifactId>allure-bom</artifactId>
+            <version>${allure.version}</version>
+            <type>pom</type>
+            <scope>import</scope>
+        </dependency>
+    </dependencies>
+</dependencyManagement>
 
   <build>
     <pluginManagement>
