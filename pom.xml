@@ -74,6 +74,7 @@
           <version>3.12.1</version>
         </plugin>
         <!-- FIXED: Upgraded Surefire plugin to 3.x to ensure JUnit 5 test discovery works -->
+        <!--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-->
         <plugin>
           <artifactId>maven-surefire-plugin</artifactId>
           <version>3.2.5</version>
