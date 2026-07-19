@@ -17,6 +17,13 @@ public class Hooks {
         options.addArguments("--disable-blink-features=AutomationControlled");
         options.addArguments("--start-maximized");
         options.addArguments("user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36");
+        System.out.println(System.getenv("BUILD_ID"));
+        if(System.getenv("BUILD_ID")!=null){
+        options.addArguments("--headless=new");
+        options.addArguments("--disable-gpu");
+        options.addArguments("--no-sandbox");
+        options.addArguments("--disable-dev-shm-usage");
+        }
         driver = new ChromeDriver(options); 
         return driver;
     }
