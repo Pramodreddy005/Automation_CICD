@@ -1,4 +1,4 @@
-package com.accenture;
+package com.practice;
 
 import org.junit.platform.suite.api.ConfigurationParameter;
 import org.junit.platform.suite.api.IncludeEngines;
@@ -14,3 +14,4 @@ public class RunnerTest
 {
 
 }
+
